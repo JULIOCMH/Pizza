@@ -1,8 +1,8 @@
 #root {
-min-height: 100vh;
-overflow: hidden;
-width: 100%;
-background-color: whitesmoke;
+  min-height: 100vh;
+  overflow: hidden;
+  width: 100%;
+  background-color: whitesmoke;
 }
 
 .navbar {
@@ -54,4 +54,43 @@ background-color: whitesmoke;
   margin-bottom: 1rem;
   margin-left: 1rem;
   border: solid 1px white;
+}
+
+.RegisterPage {
+  display: flex;
+  flex-direction: column;
+  color: black;
+  align-items: center;
+}
+.RegisterPage button {
+  margin-top: 1rem;
+}
+
+.login{
+    display: flex;
+  flex-direction: column;
+  color: black;
+  align-items: center;
+}
+.login button{
+  margin-top: 1rem;
+}
+
+.error{
+  background-color: red;
+  border-radius: 15px;
+  height: 3rem;
+  width: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.check{
+    background-color: green;
+  border-radius: 15px;
+  height: 3rem;
+  width: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
