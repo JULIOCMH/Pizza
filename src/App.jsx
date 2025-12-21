@@ -5,15 +5,19 @@ import Footer from "./footer.jsx";
 import Header from "./header.jsx";
 import RegisterPage from "./RegisterPage.jsx";
 import Login from "./Login.jsx";
+import Cart from "./Cart.jsx";
+import Pizzas from "./Home.jsx";
 
 function App() {
   return (
     <>
       <Navbar />
       <Header />
-      <RegisterPage/>
+      <Pizzas />
+      <Cart />
+     {/* <RegisterPage/>
       <Login/>
-     {/* <div
+       <div
         className="card"
         style={{
           display: "flex",
@@ -45,8 +49,9 @@ ac54-90f6c31eb3e3"
           ingredientes="Mozarella, pepperoni, oregano."
           precio={6950}
         ></Card>
-      </div> */}
-      <Footer />
+      </div> 
+
+      <Footer />*/}
     </>
   );
 }
